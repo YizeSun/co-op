@@ -1,5 +1,5 @@
 name: Join Co-op
-description: Tell us how you can test, and optionally share a released App Store app
+description: Tell us how you can test
 title: "[JOIN] "
 body:
   - type: markdown
@@ -43,19 +43,10 @@ body:
     validations:
       required: true
 
-  - type: input
-    id: public_app
+  - type: markdown
     attributes:
-      label: Released App Store app (optional)
-      description: If you have an app, provide its live App Store link. TestFlight-only and unreleased apps are not accepted in this phase.
-      placeholder: https://apps.apple.com/...
-
-  - type: input
-    id: other_work
-    attributes:
-      label: Other development work (optional)
-      description: You may provide a GitHub or personal website link.
-      placeholder: https://
+      value: |
+        If you have an app to offer for testing, use the separate [offer an app for testing form](https://github.com/YizeSun/co-op/issues/new?template=offer-app.yml). That form accepts an App Store link and test instructions only; it does not upload code or files.
 
   - type: checkboxes
     id: agreement
@@ -65,6 +56,4 @@ body:
         - label: I have read the community rules and understand that I may claim one test per day.
           required: true
         - label: I will not request or participate in an App Store rating, review, or ranking exchange.
-          required: true
-        - label: If I share an app, it is already released on the App Store, suitable for public testing, and not confidential.
           required: true

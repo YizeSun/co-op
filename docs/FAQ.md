@@ -6,7 +6,7 @@ The limit helps participants focus, reduces low-effort feedback, and discourages
 
 ## How does my app get listed?
 
-If you have a released App Store app, include its link in the join form. A maintainer may create an `[OPEN]` task after reviewing it. There is no separate app-submission form during this phase.
+Use the [offer an app for testing form](https://github.com/YizeSun/co-op/issues/new?template=offer-app.yml). It asks only for a live App Store link and test instructions. It does not upload code, project files, builds, credentials, or private material.
 
 ## Am I guaranteed a test?
 

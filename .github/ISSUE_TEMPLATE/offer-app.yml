@@ -1,0 +1,80 @@
+name: Offer an App for Testing
+description: Share a released App Store app and ask for focused peer feedback
+title: "[OPEN] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This form is for a live App Store link and a short test request only. It does not upload source code, project files, builds, credentials, or private material.
+
+        The pilot accepts released, non-sensitive apps that are suitable for public testing. TestFlight-only and unreleased apps are not accepted.
+
+  - type: input
+    id: app
+    attributes:
+      label: App name and App Store link
+      description: Use the public App Store page for the released app.
+      placeholder: App Name — https://apps.apple.com/...
+    validations:
+      required: true
+
+  - type: input
+    id: summary
+    attributes:
+      label: What does the app do?
+      description: Explain who the app helps and what problem it solves in one sentence.
+      placeholder: Helps people keep track of ...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: duration
+    attributes:
+      label: Estimated test time
+      options:
+        - 10 minutes
+        - 20 minutes
+        - 30 minutes
+    validations:
+      required: true
+
+  - type: textarea
+    id: tasks
+    attributes:
+      label: What should the tester try?
+      description: Give no more than three clear actions. Do not request an App Store rating or review.
+      placeholder: |
+        1. Open the app and complete the first launch
+        2. Create one example
+        3. Try to share the result
+    validations:
+      required: true
+
+  - type: input
+    id: question
+    attributes:
+      label: What do you most want to learn?
+      description: Ask one important product or usability question.
+      placeholder: Can a new user complete the first action without help?
+    validations:
+      required: true
+
+  - type: input
+    id: requirements
+    attributes:
+      label: Device or OS requirements (optional)
+      placeholder: Requires iOS 18 or later
+
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Confirmation
+      options:
+        - label: This app is already released on the App Store and is suitable for public testing.
+          required: true
+        - label: This request contains no source code, project files, credentials, private data, or confidential material.
+          required: true
+        - label: I will not ask the tester to leave an App Store rating or review.
+          required: true
+        - label: I will confirm completion based on whether feedback is genuine and specific, not whether it is positive.
+          required: true

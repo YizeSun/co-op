@@ -4,21 +4,23 @@
 
 > 测一个 App，帮助一位开发者。每天最多一个。
 
-这是一个面向 iOS 开发者的小型互测实验。认真测试一个已经上线的 App，并提交具体反馈。如果你有自己已经上架、且适合公开测试的 App，可以在加入时附上 App Store 链接，维护者会根据情况建立测试任务。
+这是一个面向 iOS 开发者的小型互测实验。认真测试一个已经上线的 App，并提交具体反馈。如果你有自己已经上架、且适合公开测试的 App，也可以提供给其他人测试。
 
 ### [加入社区](https://github.com/YizeSun/co-op/issues/new?template=join.yml)
 
 ### [寻找可测试的 App](https://github.com/YizeSun/co-op/issues?q=is%3Aissue%20is%3Aopen%20%22%5BOPEN%5D%22%20in%3Atitle)
 
+### [提供我的 App 供测试](https://github.com/YizeSun/co-op/issues/new?template=offer-app.yml)
+
 ## 只需要记住三步
 
 1. 加入社区，并说明你的测试设备和环境。
-2. 测试一个标记为 `[OPEN]` 的已上线 App。
-3. 在同一个 Issue 下提交具体反馈。
+2. 如果你有已上架 App，可以提供给其他人测试。
+3. 测试一个标记为 `[OPEN]` 的已上线 App，并提交具体反馈。
 
 ## 测试任务如何产生
 
-如果你有 App，可以在加入表单中附上 App Store 链接。维护者审核后，可能会根据这个链接建立 `[OPEN]` 测试任务。当前阶段没有单独的“提交 App”流程。
+“提供 App 供测试”只需要填写公开的 App Store 链接、测试说明和一个问题，不会上传代码、工程文件、构建包、账号或私密资料。维护者审核后，可能会建立 `[OPEN]` 测试任务。
 
 ## 每日规则
 
