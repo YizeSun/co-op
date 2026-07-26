@@ -4,21 +4,23 @@
 
 > Test one app. Help one developer. One per day.
 
-Co-op is a small peer-testing community for iOS developers. Test one released app carefully and leave useful product feedback. If you have a released App Store app of your own, include its link when you join and a maintainer may create a test task for it.
+Co-op is a small peer-testing community for iOS developers. Test one released app carefully and leave useful product feedback. If you have a released App Store app, you can offer it for testing too.
 
 ### [Join the community](https://github.com/YizeSun/co-op/issues/new?template=join.yml)
 
 ### [Find an app to test](https://github.com/YizeSun/co-op/issues?q=is%3Aissue%20is%3Aopen%20%22%5BOPEN%5D%22%20in%3Atitle)
 
+### [Offer an App for Testing](https://github.com/YizeSun/co-op/issues/new?template=offer-app.yml)
+
 ## Three steps
 
 1. Join the community and tell us about your testing setup.
-2. Test one released app marked `[OPEN]`.
-3. Submit specific feedback on the same issue.
+2. If you have a released App Store app, offer it for testing.
+3. Test one released app marked `[OPEN]` and submit specific feedback.
 
 ## How app tasks are created
 
-If you have an app, include its App Store link in the join form. Maintainers review the link and may create an `[OPEN]` task from it. There is no separate app-submission form during this phase.
+Use the app-offer form to share a live App Store link, a short description of the test, and one question you want answered. It does not upload source code, project files, builds, credentials, or private material. Maintainers review the offer and may create an `[OPEN]` task from it.
 
 ## The daily rule
 

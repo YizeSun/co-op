@@ -16,9 +16,18 @@
 5. Use the app and complete the requested steps.
 6. Submit structured feedback on the same issue.
 
-## If you have an app
+## Offer an app for testing
 
-Include your App Store link in the join form. A maintainer will review it and may create an `[OPEN]` task. Do not open a separate app-submission issue.
+Open the [offer an app for testing form](https://github.com/YizeSun/co-op/issues/new?template=offer-app.yml).
+
+The form asks only for:
+
+- a live App Store link;
+- a short description;
+- up to three test steps;
+- one question you want answered.
+
+It does not upload source code, project files, builds, credentials, or private material.
 
 Only released App Store apps that are suitable for public testing are accepted during this phase. TestFlight-only, unreleased, confidential, or NDA projects are not accepted.
 
