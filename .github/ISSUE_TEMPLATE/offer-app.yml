@@ -1,5 +1,5 @@
-name: Offer an App for Testing
-description: Share a released App Store app and ask for focused peer feedback
+name: Provide an App Store Link for Testing
+description: Provide a public App Store link and ask for focused peer feedback
 title: "[OPEN] "
 body:
   - type: markdown

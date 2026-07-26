@@ -10,7 +10,7 @@ Co-op is a small peer-testing community for iOS developers. Test one released ap
 
 ### [Find an app to test](https://github.com/YizeSun/co-op/issues?q=is%3Aissue%20is%3Aopen%20%22%5BOPEN%5D%22%20in%3Atitle)
 
-### [Offer an App for Testing](https://github.com/YizeSun/co-op/issues/new?template=offer-app.yml)
+### [Provide an App Store Link for Testing](https://github.com/YizeSun/co-op/issues/new?template=offer-app.yml)
 
 ## Three steps
 
@@ -20,7 +20,7 @@ Co-op is a small peer-testing community for iOS developers. Test one released ap
 
 ## How app tasks are created
 
-Use the app-offer form to share a live App Store link, a short description of the test, and one question you want answered. It does not upload source code, project files, builds, credentials, or private material. Maintainers review the offer and may create an `[OPEN]` task from it.
+Use the app-offer form to provide a live App Store link, a short description of the test, and one question you want answered. It does not upload source code, project files, builds, credentials, or private material. Maintainers review the link and may create an `[OPEN]` task from it.
 
 ## The daily rule
 

@@ -6,7 +6,7 @@ The limit helps participants focus, reduces low-effort feedback, and discourages
 
 ## How does my app get listed?
 
-Use the [offer an app for testing form](https://github.com/YizeSun/co-op/issues/new?template=offer-app.yml). It asks only for a live App Store link and test instructions. It does not upload code, project files, builds, credentials, or private material.
+Use the [provide an App Store link for testing form](https://github.com/YizeSun/co-op/issues/new?template=offer-app.yml). It asks only for a live App Store link and test instructions. It does not upload code, project files, builds, credentials, or private material.
 
 ## Am I guaranteed a test?
 
