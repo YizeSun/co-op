@@ -4,30 +4,26 @@
 
 The limit helps participants focus, reduces low-effort feedback, and discourages bulk browsing of other people's products.
 
-## Am I guaranteed a test after testing another app?
+## How does my app get listed?
 
-After completing one useful test, you may submit one app. Maintainers match participants manually during the pilot and will try to complete each match, but cannot promise a fixed delivery time.
+If you have a released App Store app, include its link in the join form. A maintainer may create an `[OPEN]` task after reviewing it. There is no separate app-submission form during this phase.
 
-## May I submit multiple apps?
+## Am I guaranteed a test?
 
-Not during the pilot. Complete one test, then submit one app.
+No. Maintainers create and match tasks manually, so timing depends on the number of participants and available apps.
 
 ## May I ask a tester to leave an App Store review?
 
 No. The community only collects beta-testing, bug, usability, and product-experience feedback.
 
-## May I submit an unreleased app?
+## Can I share a TestFlight app?
 
-Only if it uses a public TestFlight link and is suitable for public testing. Projects that require an NDA or strict access control are not currently accepted.
+Not during this phase. We only accept apps already released on the App Store and suitable for public testing.
 
 ## What if the tester leaves negative feedback?
 
 Negative feedback is allowed. If the tester completed the task, remained respectful, and provided specific observations, confirm completion. If necessary information is missing, ask only for that information.
 
-## What if a TestFlight link expires?
-
-The developer should update the task issue and leave a comment. A maintainer may pause the task until the link works again.
-
 ## Must I be a developer?
 
-The pilot primarily serves independent iOS developers, but a tester with a compatible device who is willing to provide careful feedback may also apply.
+The pilot primarily serves iOS developers. A tester with a compatible device who is willing to provide careful feedback may also apply.

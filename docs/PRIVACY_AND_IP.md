@@ -4,7 +4,7 @@
 
 Anyone may be able to see issues, comments, screenshots, and links in the public repository. Only submit information suitable for public display.
 
-The pilot does not provide an NDA or a promise of private testing. Do not publish a product here if it still contains highly confidential business logic, undisclosed designs, or important technology that must remain secret.
+The pilot only accepts apps already released on the App Store. It does not provide an NDA or a promise of private testing. Do not share an app here if it still contains highly confidential business logic, undisclosed designs, or important technology that must remain secret.
 
 ## Never submit
 

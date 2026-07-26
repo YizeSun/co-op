@@ -33,7 +33,7 @@ This community is only for product experience, bug, and usability feedback.
 
 ## 5. Public does not mean secret
 
-The pilot only handles apps suitable for public testing. Do not submit:
+The pilot only handles released App Store apps suitable for public testing. Do not share:
 
 - source code or access to a code repository;
 - Figma source files, internal designs, or roadmaps;
@@ -41,7 +41,7 @@ The pilot only handles apps suitable for public testing. Do not submit:
 - access tokens, API keys, or test-account passwords;
 - undisclosed trade secrets.
 
-If an app requires strict confidentiality, wait for a future private-testing phase.
+TestFlight-only, unreleased, NDA, private, and confidential projects are not accepted during this phase.
 
 ## Enforcement
 

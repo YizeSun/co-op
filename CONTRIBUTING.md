@@ -16,15 +16,11 @@
 5. Use the app and complete the requested steps.
 6. Submit structured feedback on the same issue.
 
-## Submit your own app
+## If you have an app
 
-After completing one useful test:
+Include your App Store link in the join form. A maintainer will review it and may create an `[OPEN]` task. Do not open a separate app-submission issue.
 
-1. Open the [app submission form](https://github.com/YizeSun/co-op/issues/new?template=submit-app.yml).
-2. Provide an App Store or public TestFlight link.
-3. Explain what the app does in one sentence.
-4. Give the tester no more than three clear steps.
-5. Ask the one question you most want answered.
+Only released App Store apps that are suitable for public testing are accepted during this phase. TestFlight-only, unreleased, confidential, or NDA projects are not accepted.
 
 After review, the task remains `[OPEN]`. Once claimed, its title moves through:
 
