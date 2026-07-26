@@ -85,6 +85,7 @@ Participants normally only need to look for `[OPEN]` tasks. Maintainers manage s
 - [How to participate](CONTRIBUTING.md)
 - [How to write useful feedback](docs/FEEDBACK_GUIDE.md)
 - [Privacy, confidentiality, and IP](docs/PRIVACY_AND_IP.md)
+- [What is public in Co-op](docs/DATA_VISIBILITY.md)
 - [Moderation, reports, and appeals](docs/MODERATION.md)
 - [Frequently asked questions](docs/FAQ.md)
 

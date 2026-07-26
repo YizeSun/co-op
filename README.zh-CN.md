@@ -58,3 +58,5 @@ Device and OS:
 这里不是 App Store 好评互换平台。不得要求测试者留下评分或评论，也不要公开 Apple Account 邮箱、真实姓名、源码、密码、密钥或保密材料。
 
 完整规则和文档以[英文主页](README.md)为准。
+
+信息公开范围见[公开信息与隐私边界](docs/DATA_VISIBILITY.md)。
