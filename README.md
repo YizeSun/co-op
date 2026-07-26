@@ -22,6 +22,12 @@ Co-op is a small peer-testing community for iOS developers. Test one released ap
 
 Use the app-offer form to provide a live App Store link, a short description of the test, and one question you want answered. It does not upload source code, project files, builds, credentials, or private material. Maintainers review the link and may create an `[OPEN]` task from it.
 
+## Pilot access
+
+The pilot runs through GitHub Issues. You need a GitHub account to join, claim a test, and submit feedback; no separate Co-op account is required at this stage.
+
+The first cohort is limited to four iOS developers. We will open more places after the first group completes its initial tests.
+
 ## The daily rule
 
 **Each person may claim one test per day and must finish it before claiming another.**
