@@ -30,4 +30,4 @@ The developer should update the task issue and leave a comment. A maintainer may
 
 ## Must I be a developer?
 
-The pilot primarily serves indie iOS developers, but a tester with a compatible device who is willing to provide careful feedback may also apply.
+The pilot primarily serves independent iOS developers, but a tester with a compatible device who is willing to provide careful feedback may also apply.

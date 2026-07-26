@@ -1,16 +1,16 @@
-# Tester Community
+# Co-op
 
 [中文入口](README.zh-CN.md)
 
 > Test one app. Earn one test. One per day.
 
-Tester Community is an open peer-testing experiment for indie iOS developers. Test one app carefully and leave useful product feedback, then submit one app of your own for another community member to test.
+Co-op is an open peer-testing community for independent iOS developers. Test one app carefully and leave useful product feedback, then submit one app of your own for another community member to test.
 
-### [Join the community](https://github.com/YizeSun/tester-community/issues/new?template=join.yml)
+### [Join the community](https://github.com/YizeSun/co-op/issues/new?template=join.yml)
 
-### [Find an app to test](https://github.com/YizeSun/tester-community/issues?q=is%3Aissue%20is%3Aopen%20%22%5BOPEN%5D%22%20in%3Atitle)
+### [Find an app to test](https://github.com/YizeSun/co-op/issues?q=is%3Aissue%20is%3Aopen%20%22%5BOPEN%5D%22%20in%3Atitle)
 
-### [Submit my app](https://github.com/YizeSun/tester-community/issues/new?template=submit-app.yml)
+### [Submit my app](https://github.com/YizeSun/co-op/issues/new?template=submit-app.yml)
 
 ## Three steps
 

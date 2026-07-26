@@ -1,6 +1,6 @@
 # Code of Conduct
 
-Tester Community exists so developers can exchange candid feedback while remaining respectful and safe.
+Co-op exists so developers can exchange candid feedback while remaining respectful and safe.
 
 ## Expected behavior
 
