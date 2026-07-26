@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Find an app to test
+    url: https://github.com/YizeSun/tester-community/issues?q=is%3Aissue%20is%3Aopen%20%22%5BOPEN%5D%22%20in%3Atitle
+    about: View tasks that are currently waiting for a tester
+  - name: Read the community rules
+    url: https://github.com/YizeSun/tester-community/blob/main/RULES.md
+    about: Learn about the one-per-day limit, honest feedback, and the ban on rating exchanges

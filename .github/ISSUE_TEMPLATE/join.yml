@@ -1,0 +1,61 @@
+name: Join the community
+description: Tell us which device you can use for testing
+title: "[JOIN] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Welcome! Only provide information needed for test matching. Do not submit your real name, Apple Account email address, phone number, or other private information.
+
+  - type: input
+    id: device
+    attributes:
+      label: Device
+      description: For example, iPhone 16 Pro or iPad Air
+      placeholder: iPhone 16 Pro
+    validations:
+      required: true
+
+  - type: input
+    id: os
+    attributes:
+      label: OS version
+      description: For example, iOS 26.4
+      placeholder: iOS 26.4
+    validations:
+      required: true
+
+  - type: input
+    id: languages
+    attributes:
+      label: Testing languages
+      description: For example, English, Chinese, or German
+      placeholder: English, Chinese
+    validations:
+      required: true
+
+  - type: input
+    id: timezone
+    attributes:
+      label: Time zone
+      description: A city or UTC time zone is enough
+      placeholder: Europe/Berlin
+    validations:
+      required: true
+
+  - type: input
+    id: portfolio
+    attributes:
+      label: Released app or development work (optional)
+      description: You may provide an App Store, GitHub, or personal website link
+      placeholder: https://
+
+  - type: checkboxes
+    id: agreement
+    attributes:
+      label: Confirmation
+      options:
+        - label: I have read the community rules and understand that I may claim one test per day.
+          required: true
+        - label: I will not request or participate in an App Store rating, review, or ranking exchange.
+          required: true
