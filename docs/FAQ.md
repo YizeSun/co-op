@@ -18,7 +18,7 @@ You need a GitHub account to join, claim a test, and submit feedback. No separat
 
 ## How many people can join?
 
-The first cohort is limited to four iOS developers. More places may open after the first group completes its initial tests.
+The pilot aims to include up to ten iOS developers. We will onboard people in small waves: four in the first wave, followed by smaller waves after the previous group completes its initial tests.
 
 ## May I ask a tester to leave an App Store review?
 
