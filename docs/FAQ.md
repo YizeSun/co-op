@@ -28,6 +28,12 @@ No. The community only collects beta-testing, bug, usability, and product-experi
 
 Not during this phase. We only accept apps already released on the App Store and suitable for public testing.
 
+## Why are TestFlight-only apps excluded during the pilot?
+
+The first phase uses public App Store links so tasks are stable, visible, and easy to access. TestFlight builds may expire or change, and private invitation links can grant access to unreleased software. We do not want private access links or confidential builds in public GitHub Issues.
+
+A released app that also has a TestFlight build should be tested through its public App Store listing during this phase. In a future phase, we may support public TestFlight beta links through a separate workflow. Private invitation links and invitation codes will not be posted publicly.
+
 ## What if the tester leaves negative feedback?
 
 Negative feedback is allowed. If the tester completed the task, remained respectful, and provided specific observations, confirm completion. If necessary information is missing, ask only for that information.
