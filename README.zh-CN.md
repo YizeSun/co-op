@@ -10,7 +10,7 @@
 
 ### [寻找可测试的 App](https://github.com/YizeSun/co-op/issues?q=is%3Aissue%20is%3Aopen%20%22%5BOPEN%5D%22%20in%3Atitle)
 
-### [提供我的 App 供测试](https://github.com/YizeSun/co-op/issues/new?template=offer-app.yml)
+### [提供 App Store 链接供测试](https://github.com/YizeSun/co-op/issues/new?template=offer-app.yml)
 
 ## 只需要记住三步
 
@@ -20,7 +20,7 @@
 
 ## 测试任务如何产生
 
-“提供 App 供测试”只需要填写公开的 App Store 链接、测试说明和一个问题，不会上传代码、工程文件、构建包、账号或私密资料。维护者审核后，可能会建立 `[OPEN]` 测试任务。
+“提供 App Store 链接供测试”只需要填写公开的 App Store 链接、测试说明和一个问题，不会上传代码、工程文件、构建包、账号或私密资料。维护者审核后，可能会建立 `[OPEN]` 测试任务。
 
 ## 每日规则
 

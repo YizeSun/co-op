@@ -18,7 +18,7 @@
 
 ## Offer an app for testing
 
-Open the [offer an app for testing form](https://github.com/YizeSun/co-op/issues/new?template=offer-app.yml).
+Open the [provide an App Store link for testing form](https://github.com/YizeSun/co-op/issues/new?template=offer-app.yml).
 
 The form asks only for:
 
