@@ -2,21 +2,23 @@
 
 [English](README.md)
 
-> 测一个 App，换一次测试。每天最多一个。
+> 测一个 App，帮助一位开发者。每天最多一个。
 
-这是一个面向独立 iOS 开发者的公开互测实验。认真测试一个 App 并提交具体反馈后，你可以提交自己的 App，让另一位参与者测试。
+这是一个面向 iOS 开发者的小型互测实验。认真测试一个已经上线的 App，并提交具体反馈。如果你有自己已经上架、且适合公开测试的 App，可以在加入时附上 App Store 链接，维护者会根据情况建立测试任务。
 
 ### [加入社区](https://github.com/YizeSun/co-op/issues/new?template=join.yml)
 
 ### [寻找可测试的 App](https://github.com/YizeSun/co-op/issues?q=is%3Aissue%20is%3Aopen%20%22%5BOPEN%5D%22%20in%3Atitle)
 
-### [提交我的 App](https://github.com/YizeSun/co-op/issues/new?template=submit-app.yml)
-
 ## 只需要记住三步
 
-1. 加入社区。
-2. 测试一个标记为 `[OPEN]` 的 App，并在同一个 Issue 下提交反馈。
-3. 提交自己的 App，等待另一位参与者测试。
+1. 加入社区，并说明你的测试设备和环境。
+2. 测试一个标记为 `[OPEN]` 的已上线 App。
+3. 在同一个 Issue 下提交具体反馈。
+
+## 测试任务如何产生
+
+如果你有 App，可以在加入表单中附上 App Store 链接。维护者审核后，可能会根据这个链接建立 `[OPEN]` 测试任务。当前阶段没有单独的“提交 App”流程。
 
 ## 每日规则
 
@@ -41,7 +43,9 @@ Device and OS:
 
 ## 当前范围
 
-第一阶段只接受已经上架的 App，或使用公开 TestFlight 链接、适合公开测试的 App。
+第一阶段只接受已经上架 App Store、适合公开测试、且不包含敏感内容的 App。
+
+暂不接受仅有 TestFlight、尚未上线、需要 NDA、需要私密权限或包含未公开商业机密的项目。
 
 这里不是 App Store 好评互换平台。不得要求测试者留下评分或评论，也不要公开 Apple Account 邮箱、真实姓名、源码、密码、密钥或保密材料。
 

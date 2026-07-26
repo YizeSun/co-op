@@ -2,21 +2,23 @@
 
 [中文入口](README.zh-CN.md)
 
-> Test one app. Earn one test. One per day.
+> Test one app. Help one developer. One per day.
 
-Co-op is an open peer-testing community for independent iOS developers. Test one app carefully and leave useful product feedback, then submit one app of your own for another community member to test.
+Co-op is a small peer-testing community for iOS developers. Test one released app carefully and leave useful product feedback. If you have a released App Store app of your own, include its link when you join and a maintainer may create a test task for it.
 
 ### [Join the community](https://github.com/YizeSun/co-op/issues/new?template=join.yml)
 
 ### [Find an app to test](https://github.com/YizeSun/co-op/issues?q=is%3Aissue%20is%3Aopen%20%22%5BOPEN%5D%22%20in%3Atitle)
 
-### [Submit my app](https://github.com/YizeSun/co-op/issues/new?template=submit-app.yml)
-
 ## Three steps
 
-1. Join the community.
-2. Test one app marked `[OPEN]` and submit feedback.
-3. Submit your own app and wait for another participant to test it.
+1. Join the community and tell us about your testing setup.
+2. Test one released app marked `[OPEN]`.
+3. Submit specific feedback on the same issue.
+
+## How app tasks are created
+
+If you have an app, include its App Store link in the join form. Maintainers review the link and may create an `[OPEN]` task from it. There is no separate app-submission form during this phase.
 
 ## The daily rule
 
@@ -41,13 +43,13 @@ Feedback may be negative. We review whether it is genuine, specific, and based o
 
 ## Current scope
 
-The pilot accepts only:
+The pilot currently accepts only:
 
 - apps already released on the App Store;
-- apps distributed through a public TestFlight link;
+- apps suitable for public use and feedback;
 - apps without highly confidential features, sensitive data, or undisclosed trade secrets.
 
-The pilot does not provide NDAs, private test rooms, or confidential-project support. Never post an Apple Account email address, real name, internal document, source code, credential, or other private information in an issue.
+The pilot does not accept TestFlight-only, unreleased, NDA, private, or confidential projects. Never post an Apple Account email address, real name, internal document, source code, credential, or other private information in an issue.
 
 ## What this is not
 
@@ -78,4 +80,4 @@ Participants normally only need to look for `[OPEN]` tasks. Maintainers manage s
 - [Moderation, reports, and appeals](docs/MODERATION.md)
 - [Frequently asked questions](docs/FAQ.md)
 
-By joining or submitting a task, you agree to follow the community rules.
+By joining or participating in a task, you agree to follow the community rules.
