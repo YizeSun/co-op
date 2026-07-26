@@ -2,14 +2,14 @@
 
 ## Join for the first time
 
-1. Open the [join form](https://github.com/YizeSun/tester-community/issues/new?template=join.yml).
+1. Open the [join form](https://github.com/YizeSun/co-op/issues/new?template=join.yml).
 2. Enter your device, OS version, testing languages, and time zone.
 3. Do not enter an Apple Account email address, real name, or other private information.
 4. Wait for a maintainer to reply `Approved—welcome!`.
 
 ## Claim a test
 
-1. Open the [list of available apps](https://github.com/YizeSun/tester-community/issues?q=is%3Aissue%20is%3Aopen%20%22%5BOPEN%5D%22%20in%3Atitle).
+1. Open the [list of available apps](https://github.com/YizeSun/co-op/issues?q=is%3Aissue%20is%3Aopen%20%22%5BOPEN%5D%22%20in%3Atitle).
 2. Choose a task compatible with your device, OS, and language.
 3. Comment `I'd like to test this`.
 4. Wait for a maintainer to confirm. Do not start before confirmation or claim multiple tasks.
@@ -20,7 +20,7 @@
 
 After completing one useful test:
 
-1. Open the [app submission form](https://github.com/YizeSun/tester-community/issues/new?template=submit-app.yml).
+1. Open the [app submission form](https://github.com/YizeSun/co-op/issues/new?template=submit-app.yml).
 2. Provide an App Store or public TestFlight link.
 3. Explain what the app does in one sentence.
 4. Give the tester no more than three clear steps.

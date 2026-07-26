@@ -1,4 +1,4 @@
-# Tester Community 中文入口
+# Co-op 中文入口
 
 [English](README.md)
 
@@ -6,11 +6,11 @@
 
 这是一个面向独立 iOS 开发者的公开互测实验。认真测试一个 App 并提交具体反馈后，你可以提交自己的 App，让另一位参与者测试。
 
-### [加入社区](https://github.com/YizeSun/tester-community/issues/new?template=join.yml)
+### [加入社区](https://github.com/YizeSun/co-op/issues/new?template=join.yml)
 
-### [寻找可测试的 App](https://github.com/YizeSun/tester-community/issues?q=is%3Aissue%20is%3Aopen%20%22%5BOPEN%5D%22%20in%3Atitle)
+### [寻找可测试的 App](https://github.com/YizeSun/co-op/issues?q=is%3Aissue%20is%3Aopen%20%22%5BOPEN%5D%22%20in%3Atitle)
 
-### [提交我的 App](https://github.com/YizeSun/tester-community/issues/new?template=submit-app.yml)
+### [提交我的 App](https://github.com/YizeSun/co-op/issues/new?template=submit-app.yml)
 
 ## 只需要记住三步
 
