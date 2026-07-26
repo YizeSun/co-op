@@ -12,6 +12,14 @@ Use the [provide an App Store link for testing form](https://github.com/YizeSun/
 
 No. Maintainers create and match tasks manually, so timing depends on the number of participants and available apps.
 
+## Do I need a Co-op account?
+
+You need a GitHub account to join, claim a test, and submit feedback. No separate Co-op account is required during the pilot.
+
+## How many people can join?
+
+The first cohort is limited to four iOS developers. More places may open after the first group completes its initial tests.
+
 ## May I ask a tester to leave an App Store review?
 
 No. The community only collects beta-testing, bug, usability, and product-experience feedback.
