@@ -26,7 +26,7 @@ Use the app-offer form to provide a live App Store link, a short description of 
 
 The pilot runs through GitHub Issues. You need a GitHub account to join, claim a test, and submit feedback; no separate Co-op account is required at this stage.
 
-The pilot aims to include up to ten iOS developers. We will onboard people in small waves so every task can be handled manually. The first wave has four people; later waves open after the previous group completes its initial tests.
+The pilot starts as a small peer-testing group for iOS developers. We aim to include up to ten people, onboarded in small waves so every task can be handled manually. The first wave has four people; later waves open after the previous group completes its initial tests.
 
 ## The daily rule
 
