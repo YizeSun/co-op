@@ -1,7 +1,5 @@
 # Co-op
 
-[中文入口](README.zh-CN.md)
-
 > Test one app. Help one developer. One per day.
 
 Co-op is a small peer-testing community for iOS developers. Test one released app carefully and leave useful product feedback. If you have a released App Store app, you can offer it for testing too.
